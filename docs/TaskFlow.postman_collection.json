@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "TaskFlow API",
+    "description": "TaskFlow görev yönetim API'si için 5 temel CRUD isteği.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{ "key": "baseUrl", "value": "http://localhost:3000" }],
+  "item": [
+    {
+      "name": "1 - Görev Ekleme",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Postman testleri\",\n  \"description\": \"CRUD uçlarını Postman ile test et\",\n  \"status\": \"todo\",\n  \"priority\": \"medium\",\n  \"assignee\": \"furkan\"\n}"
+        },
+        "url": "{{baseUrl}}/tasks"
+      }
+    },
+    {
+      "name": "2 - Görev Listeleme",
+      "request": { "method": "GET", "url": "{{baseUrl}}/tasks" }
+    },
+    {
+      "name": "3 - Görev Detayı",
+      "request": { "method": "GET", "url": "{{baseUrl}}/tasks/4" }
+    },
+    {
+      "name": "4 - Görev Güncelleme",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"done\",\n  \"priority\": \"high\"\n}"
+        },
+        "url": "{{baseUrl}}/tasks/4"
+      }
+    },
+    {
+      "name": "5 - Görev Silme",
+      "request": { "method": "DELETE", "url": "{{baseUrl}}/tasks/4" }
+    }
+  ]
+}

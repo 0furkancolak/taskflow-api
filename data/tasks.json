@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Login ekranı tasarımı",
+    "description": "Mobil uygulama için giriş ekranının arayüz tasarımını hazırla.",
+    "status": "done",
+    "priority": "high",
+    "assignee": "zeynep",
+    "createdAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Kullanıcı API uç noktaları",
+    "description": "Kullanıcı kayıt ve listeleme endpoint'lerini geliştir.",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "musa",
+    "createdAt": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Haftalık sprint raporu",
+    "description": "Tamamlanan ve bekleyen görevleri özetleyen raporu hazırla.",
+    "status": "todo",
+    "priority": "low",
+    "assignee": "ayse",
+    "createdAt": "2026-12-03T14:15:00.000Z"
+  }
+]
